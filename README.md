@@ -146,10 +146,6 @@ shellcheck linuxguard.sh install.sh uninstall.sh core/*.sh modules/*.sh reports/
 - Integrity baselines cover regular files only and do not capture every metadata attribute.
 - The current version is a practical baseline, not a replacement for a full compliance scanner or professional security assessment.
 
-## Contributing
-
-Keep checks read-only, explain limitations, quote variables, handle missing commands, and include tests for new behavior. Do not add automatic system-changing behavior without a separate, explicit and reviewed design.
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
